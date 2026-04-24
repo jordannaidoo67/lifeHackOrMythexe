@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">Life Hack or Urban Myth</string>
+    <string name="start_quiz">Start Quiz</string>
+    <string name="life_hack">Life Hack</string>
+    <string name="urban_myth">Urban Myth</string>
+    <string name="your_score">Your Score</string>
+    <string name="restart_quiz">Restart Quiz</string>
+    <string name="score_format">%1$d / %2$d</string>
+</resources>
